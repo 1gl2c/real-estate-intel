@@ -67,7 +67,7 @@ const useAppStore = create(
       }),
 
       // ─── View ──────────────────────────────────────────────────────
-      view: 'split',
+      view: typeof window !== 'undefined' && window.innerWidth >= 768 ? 'split' : 'list',
       setView: (v) => set({ view: v }),
       selectedPropertyId: null,
       setSelectedProperty: (id) => set({ selectedPropertyId: id }),

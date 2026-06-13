@@ -25,7 +25,7 @@ export default function PropertyCard({ property, onClick, compact = false }) {
     <div
       onClick={() => onClick?.(property)}
       className="group relative cursor-pointer rounded-xl overflow-hidden transition-all duration-200 hover:translate-y-[-2px]"
-      style={{ background: '#111827', border: '1px solid #1e2d45' }}
+      style={{ background: '#111827', border: '1px solid #1e2d45', marginBottom: 12 }}
     >
       {/* Image */}
       {!compact && (
